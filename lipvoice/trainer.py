@@ -122,6 +122,7 @@ def fit(model, cfg, tok, train_rows, val_rows, out_dir, device, log_name="train_
     scaler = torch.amp.GradScaler(device.type, enabled=T["amp"] and device.type == "cuda")
 
     best, bad = float("inf"), 0
+    os.makedirs(out_dir, exist_ok=True)
     log_path = os.path.join(out_dir, log_name)
     for ep in range(1, T["epochs"] + 1):
         set_frozen(ep <= T.get("freeze_frontend_epochs", 0))
