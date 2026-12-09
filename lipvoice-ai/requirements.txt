@@ -1,0 +1,21 @@
+# Inti
+numpy>=1.24
+opencv-python>=4.8
+mediapipe>=0.10.14
+torch>=2.2
+pyyaml>=6.0
+tqdm>=4.66
+scipy>=1.10
+
+# Text-to-Speech (pilih salah satu / semua)
+transformers>=4.40      # backend "mms" (facebook/mms-tts-ind)
+sounddevice>=0.4        # pemutar audio
+pyttsx3>=2.90           # backend "pyttsx3" (offline, suara OS)
+gTTS>=2.5               # backend "gtts" (butuh internet)
+
+# Opsional
+# ultralytics>=8.2      # eksperimen hybrid YOLO + MediaPipe
+# onnx>=1.15            # scripts/export_onnx.py
+
+# Pengembangan
+pytest>=7.4

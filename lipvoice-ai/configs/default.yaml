@@ -1,0 +1,73 @@
+# ======================== LIPVOICE AI — konfigurasi default ========================
+seed: 42
+
+paths:
+  raw_dir: data/raw                  # data/raw/<speaker>/<clip>.mp4 + <clip>.txt
+  processed_dir: data/processed      # hasil preprocess (npz + manifest.csv)
+  face_model: models/face_landmarker.task
+  output_dir: runs/baseline
+  lm: models/char_lm.json            # dibuat oleh scripts/build_lm.py
+  phrases: data/sentences_id.txt     # korpus kalimat / frasa cepat
+
+preprocess:
+  fps: 25
+  roi_size: 96
+  mouth_scale: 1.9          # lebar crop = 1.9 x lebar mulut
+  clahe: true               # normalisasi pencahayaan adaptif
+  yolo_weights: null        # isi path bobot YOLO-face untuk eksperimen hybrid YOLO + MediaPipe
+
+data:
+  crop: 88
+  min_valid: 0.6            # buang klip jika < 60% frame wajah terdeteksi
+  max_frames: 400
+  split:
+    mode: speaker           # speaker (speaker-independent) | sentence
+    val_speakers: []        # contoh: [spk05]
+    test_speakers: []       # contoh: [spk06]
+    val_frac: 0.1
+    test_frac: 0.1
+  augment:
+    flip: 0.5
+    lighting: 0.8
+    occlusion: 0.3
+    noise: 0.3
+    speed: 0.5
+    time_mask: 0.5
+
+model:
+  temporal: bigru           # bigru | transformer | tcn
+  d_model: 256
+  num_layers: 3
+  nhead: 4
+  dropout: 0.2
+  use_video: true           # Mouth ROI (RGB->gray)
+  use_landmarks: true       # fitur landmark bibir MediaPipe
+  frontend_width: 64
+
+train:
+  epochs: 80
+  batch_size: 8
+  lr: 3.0e-4
+  weight_decay: 0.01
+  warmup_epochs: 3
+  grad_clip: 5.0
+  num_workers: 4
+  amp: true
+  patience: 15              # early stopping (epoch tanpa perbaikan WER val)
+  init_checkpoint: null     # bobot pretraining (mis. dari LRS3/LRW) -> dimuat parsial
+  freeze_frontend_epochs: 0
+
+decode:
+  beam: 16
+  alpha: 0.5                # bobot LM karakter
+  beta: 1.0                 # bonus panjang
+  snap: true                # snap ke frasa yang dikenal jika cukup dekat
+
+realtime:
+  camera: 0
+  trigger: ptt              # ptt (tekan SPASI) | auto (deteksi gerak bibir)
+  auto_start_motion: 0.012  # ambang gerak MAR untuk mulai merekam (mode auto)
+  auto_silence_sec: 0.7     # diam selama ini -> kalimat selesai
+  min_frames: 12
+  min_confidence: 0.35      # di bawah ini tidak diucapkan, minta ulang
+  tts_backend: mms          # mms | gtts | pyttsx3

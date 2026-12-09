@@ -1,0 +1,130 @@
+# Korpus kalimat komunikasi sehari-hari (Bahasa Indonesia).
+# Dipakai untuk: (1) prompt perekaman dataset, (2) language model karakter, (3) frasa cepat.
+# Satu kalimat per baris. Baris diawali '#' diabaikan. Silakan tambah sesuai kebutuhan pengguna.
+
+# --- Sapaan & sopan santun ---
+halo
+selamat pagi
+selamat siang
+selamat sore
+selamat malam
+apa kabar
+saya baik baik saja
+terima kasih
+terima kasih banyak
+sama sama
+maaf
+permisi
+tolong
+sampai jumpa
+hati hati di jalan
+senang bertemu dengan anda
+siapa nama kamu
+nama saya
+iya
+tidak
+mungkin
+saya setuju
+saya tidak setuju
+tunggu sebentar
+sebentar ya
+
+# --- Kebutuhan dasar ---
+saya ingin minum air
+saya haus
+saya lapar
+saya ingin makan
+saya sudah kenyang
+saya ingin ke kamar mandi
+saya ingin tidur
+saya mengantuk
+saya capek
+saya ingin istirahat
+saya ingin duduk
+saya ingin berdiri
+saya kedinginan
+saya kepanasan
+tolong nyalakan kipas
+tolong matikan lampu
+tolong nyalakan lampu
+tolong ambilkan handphone saya
+tolong ambilkan kacamata saya
+tolong buka jendela
+tolong tutup pintu
+tolong pelan pelan
+tolong ulangi lagi
+tolong bantu saya
+saya butuh bantuan
+
+# --- Kesehatan & darurat ---
+saya sakit
+saya merasa pusing
+kepala saya sakit
+perut saya sakit
+dada saya sakit
+saya sesak napas
+saya mual
+saya demam
+saya ingin minum obat
+sudah waktunya minum obat
+tolong panggil dokter
+tolong panggil perawat
+tolong panggil ambulans
+ini darurat
+saya alergi obat
+saya tidak bisa bicara
+saya bisa mendengar
+tolong tulis di kertas
+saya merasa lebih baik
+rasa sakitnya bertambah
+
+# --- Keluarga & sosial ---
+di mana ibu
+di mana ayah
+tolong telepon keluarga saya
+saya kangen kamu
+saya sayang kamu
+ayo kita pergi
+kapan kita pulang
+saya ingin pulang
+saya ingin jalan jalan
+saya senang sekali
+saya sedih
+saya bingung
+saya tidak mengerti
+saya mengerti
+bisa bicara lebih pelan
+
+# --- Aktivitas & tempat ---
+jam berapa sekarang
+hari ini hari apa
+di mana toilet
+berapa harganya
+saya mau beli ini
+saya mau bayar
+apakah ada kembalian
+saya mau pesan makanan
+saya mau pesan minuman
+saya mau kopi
+saya mau teh manis
+tidak pakai gula
+tolong bungkus
+saya mau naik ojek
+tolong antar saya ke rumah sakit
+tolong antar saya ke stasiun
+saya sedang menunggu teman
+apakah tempat ini kosong
+boleh saya duduk di sini
+di mana halte bus
+
+# --- Pekerjaan & sekolah ---
+saya sudah selesai
+saya belum selesai
+saya punya pertanyaan
+boleh saya bertanya
+saya ingin menyampaikan sesuatu
+tolong kirim pesan
+saya akan datang besok
+saya tidak bisa datang hari ini
+rapatnya jam berapa
+tolong jelaskan sekali lagi
