@@ -1,9 +1,9 @@
-# LIPVOICE AI 👄🔊
+# LIPVOICE AI
 **Adaptive Indonesian Visual Speech Recognition for Assistive Communication**
 *Giving a voice to those who cannot speak.*
 
-LIPVOICE AI membaca **gerakan bibir** dari kamera, mengubahnya menjadi **kalimat Bahasa Indonesia**, lalu
-mengucapkannya dengan **Text-to-Speech**. Ditujukan untuk orang dengan hambatan bicara yang masih
+LIPVOICE AI membaca gerakan bibir dari kamera, mengubahnya menjadi kalimat Bahasa Indonesia, lalu
+mengucapkannya dengan Text-to-Speech. Ditujukan untuk orang dengan hambatan bicara yang masih
 mampu mengartikulasikan gerakan mulut.
 
 ```mermaid
@@ -78,7 +78,7 @@ python scripts/record_dataset.py --speaker spk01 --repeats 3 --shuffle
   jarak kamera, sudut wajah, kacamata/kumis/hijab.
 - Data video lain juga bisa: taruh di `data/raw/<speaker>/<clip>.mp4` + transkrip `<clip>.txt`.
 
-> ⚠️ **Privasi**: video wajah adalah data biometrik. Minta persetujuan tertulis (informed consent),
+> **Privasi**: video wajah adalah data biometrik. Minta persetujuan tertulis (informed consent),
 > simpan lokal/terenkripsi, dan jangan commit `data/` ke GitHub (sudah di-`.gitignore`).
 
 ## 3. Preprocessing
