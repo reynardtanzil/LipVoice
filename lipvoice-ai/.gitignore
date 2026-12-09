@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Data wajah pengguna (JANGAN di-commit: data pribadi/biometrik)
+data/raw/
+data/processed/
+
+# Model & hasil training
+models/*
+!models/.gitkeep
+runs/
+*.pt
+*.pth
+*.onnx
+*.task
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
